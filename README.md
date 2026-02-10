@@ -1,70 +1,63 @@
-# Getting Started with Create React App
+#  Caixa+Perto - Educação Financeira Gamificada
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+O **Caixa+Perto** é um protótipo funcional de um webapp criado em React para modernizar a experiência de usuários de aplicativos de benefícios governamentais (como o Caixa Tem). O objetivo é utilizar a gamificação para ensinar educação financeira, recompensando o aprendizado com benefícios reais.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+##  A Proposta
+A ideia central é transformar o acesso ao benefício em uma jornada de aprendizado. Ao navegar pelo app, o usuário encontra trilhas educativas que utilizam vídeos curtos e missões práticas. Ao concluir essas etapas, o usuário acumula **XP** e **Pontos**, promovendo uma mudança real de comportamento financeiro.
 
-### `npm start`
+### O Ciclo de Gamificação:
+1. **Aprender:** O usuário assiste a conteúdos objetivos sobre finanças.
+2. **Praticar:** Conclui missões dentro do contexto do app (ex: organizar gastos, entender reserva de emergência).
+3. **Ganhar:** Acumula XP para subir de nível e Pontos para o catálogo de recompensas.
+4. **Resgatar:** Troca os pontos por benefícios como descontos em supermercados, farmácias ou recargas de celular.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+##  Tecnologias e Conceitos Aplicados
+- **React.js**: Biblioteca base para a construção da interface.
+- **Context API**: Gerenciamento global de estado (XP, Pontos, Histórico de Resgates e Missões).
+- **React Router Dom**: Sistema de navegação entre Home, Trilhas, Loja e Perfil.
+- **LocalStorage & Hooks**: Persistência de dados customizada para evitar perda de progresso ao atualizar a página (F5).
+- **Gamificação**: Implementação de barras de progresso, sistema de níveis e feedback visual (Notifications/Toasts).
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+##  Funcionalidades Implementadas no Protótipo
+- [x] **Home Inteligente:** Identifica a última trilha acessada e exibe o progresso atualizado.
+- [x] **Trilhas e Missões Unificadas:** Sistema que garante IDs únicos para cada missão através do mapeamento `trilhaId-missaoId`.
+- [x] **Loja de Recompensas Funcional:** Validação de saldo de pontos e processamento de resgate.
+- [x] **Perfil Completo:** Dashboard com nível, XP, saldo e histórico de recompensas já resgatadas.
+- [x] **Sistema de Notificações:** Avisos flutuantes automáticos ao ganhar pontos ou subir de nível.
+- [x] **Persistência Total:** Todo o progresso é salvo no navegador do usuário.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+##  Como Executar o Projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Clone este repositório:**
+   ```bash
+   git clone [https://github.com/joaovfittipaldi/CAIXA-Perto.git](https://github.com/joaovfittipaldi/CAIXA-Perto.git)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. **Instale as dependências:**
+    ```bash
+    npm install
 
-### `npm run eject`
+3. **Inicie o projeto:**
+    ```bash
+    npm start
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+###  Estrutura de Arquivos (Principais)
+* **`src/context/UserContext.jsx`**: Gerencia a lógica de gamificação e persistência.
+* **`src/components/Home.jsx`**: Dashboard principal com resumo do usuário.
+* **`src/components/TrilhaDetalhe.jsx`**: Área de aprendizado com vídeo mockado e missões.
+* **`src/components/Recompensas.jsx`**: Catálogo de trocas de pontos.
+* **`src/components/Perfil.jsx`**: Carteira do usuário e histórico de conquistas.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+###  Próximos Passos
+* Implementação de Quizzes para validação de conhecimento.
+* Integração com APIs reais de conteúdo em vídeo.
+* Refinamento do Design System para acessibilidade (foco em dispositivos móveis).
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+> Este projeto foi desenvolvido como um protótipo funcional para demonstrar o potencial da gamificação em serviços públicos. 
